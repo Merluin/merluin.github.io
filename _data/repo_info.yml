@@ -1,0 +1,16 @@
+# Descriptions shown on the repositories page (static, no external service needed).
+# Key = "owner/repo" exactly as listed in _data/repositories.yml.
+merluin/Psychopy_SST_template:
+  description: "Stop Signal Task in PsychoPy3 with R scripts to compute SSRT."
+merluin/TMS-TouchPad-P4R4:
+  description: "Open-source Arduino and Raspberry Pi interface to control TMS triggers."
+merluin/BR_setting:
+  description: "Low-cost VR headset setup for binocular rivalry experiments with PsychoPy."
+merluin/Statistical-Analysis-Course:
+  description: "Material for a statistical analysis course."
+merluin/Data_analysis_template:
+  description: "Template for analysing PsychoPy behavioural data in R."
+arca-dpss/course-psychopy3:
+  description: "Material for the ARCA PsychoPy3 workshop."
+Ippolz/SiliconSpike:
+  description: "Arduino-based open-source trigger box for TMS (Silicon Spike)."
