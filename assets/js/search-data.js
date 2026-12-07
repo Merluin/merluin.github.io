@@ -37,22 +37,22 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "post-oris-professional-judgements-on-skin-displacement-in-facial-expressions",
+        },{id: "post-oris-explained-for-everyone-how-the-skin-helps-the-mouth-move",
+        
+          title: "ORIS, explained for everyone: how the skin helps the mouth move",
+        
+        description: "A simple idea about how we make facial expressions, and why the skin may matter more than the muscles.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/ORIS-spiegato/";
+          
+        },
+      },{id: "post-oris-professional-judgements-on-skin-displacement-in-facial-expressions",
         
           title: "ORIS: Professional Judgements on Skin Displacement in Facial Expressions",
         
         description: "Collection of expert judgements on the direction and intensity of skin displacement in classic emotional expressions.",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2026/SKINENG/";
-          
-        },
-      },{id: "post-oris-giudizi-professionali-sullo-spostamento-cutaneo-nelle-espressioni-facciali",
-        
-          title: "ORIS: Giudizi professionali sullo spostamento cutaneo nelle espressioni facciali",
-        
-        description: "Raccolta di giudizi esperti sulla direzione e sull’intensità dello spostamento della cute nelle espressioni emotive classiche.",
         section: "Posts",
         handler: () => {
           
@@ -139,6 +139,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_5/";
+            },},{id: "news-upcoming-arca-psychopy-course-starting-december-14-2026",
+          title: 'Upcoming ARCA PsychoPy Course – Starting December 14, 2026',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_6/";
             },},{
         id: 'social-bluesky',
         title: 'Bluesky',
