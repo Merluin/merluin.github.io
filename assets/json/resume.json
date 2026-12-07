@@ -24,6 +24,33 @@
   },
   "work": [
     {
+      "name": "University of Magna Graecia, Catanzaro",
+      "position": "Adjunct Professor of General Psychology (Bachelor in Nursing)",
+      "url": "https://www.unicz.it",
+      "startDate": "2026-04-01",
+      "endDate": null,
+      "summary": "Adjunct teaching, M-PSI/01 · 20 hours · 2 CFU.",
+      "highlights": []
+    },
+    {
+      "name": "University of Magna Graecia, Catanzaro",
+      "position": "Adjunct Professor of General Psychology (Master in Health Professions of Rehabilitation)",
+      "url": "https://www.unicz.it",
+      "startDate": "2025-12-01",
+      "endDate": null,
+      "summary": "Adjunct teaching, M-PSI/01 · 24 hours · 3 CFU.",
+      "highlights": []
+    },
+    {
+      "name": "Institut des Sciences Cognitives Marc Jeannerod, CNRS",
+      "position": "Post-doctoral Visiting Researcher",
+      "url": "https://www.cnrs.fr/en",
+      "startDate": "2026-03-01",
+      "endDate": "2026-06-30",
+      "summary": "Visiting research period, Bron, France.",
+      "highlights": []
+    },
+    {
       "name": "University of Bologna",
       "position": "Post-doctoral Fellow",
       "url": "https://www.unibo.it",
@@ -34,10 +61,10 @@
     },
     {
       "name": "University of Padova",
-      "position": "Teaching Assistant in General Psychology",
+      "position": "Tutor, General Psychology (Module B)",
       "url": "https://www.unipd.it",
-      "startDate": "2025-10-01",
-      "endDate": "2026-09-30",
+      "startDate": "2022-10-01",
+      "endDate": null,
       "summary": "Course: General Psychology Methods in Psychological Science (First Cycle Degree).",
       "highlights": []
     },
@@ -73,7 +100,7 @@
       "position": "Post-lauream Intern",
       "url": "https://www.unipd.it",
       "startDate": "2022-02-01",
-      "endDate": "2023-01-30",
+      "endDate": "2023-02-28",
       "summary": "Psychological and neuropsychological testing as part of clinical and research activities.",
       "highlights": ["PI: Prof. Paola Sessa"]
     },
@@ -91,7 +118,7 @@
       "position": "PhD Visiting Researcher",
       "url": "https://www.cnrs.fr/en",
       "startDate": "2020-01-07",
-      "endDate": "2020-10-07",
+      "endDate": "2021-01-31",
       "summary": "Research on tool use in macaques and spike data analysis.",
       "highlights": ["Supervisor: Dr. Pier Francesco Ferrari"]
     },
@@ -109,7 +136,7 @@
       "position": "Clinical Observer",
       "url": "https://slam.nhs.uk",
       "startDate": "2016-06-22",
-      "endDate": "2017-02-22",
+      "endDate": "2016-10-31",
       "summary": "Observation in behavioral genetics and adult ADHD clinics.",
       "highlights": ["Supervisor: Dr. Dean Robertson"]
     },
@@ -127,7 +154,7 @@
       "position": "Volunteer Research Assistant",
       "url": "https://www.bbk.ac.uk",
       "startDate": "2015-06-28",
-      "endDate": "2015-07-31",
+      "endDate": "2015-09-30",
       "summary": "Tactile stimulation study on body representation.",
       "highlights": ["PI: Prof. Matthew Longo"]
     }
@@ -150,8 +177,8 @@
       "location": "Padova, Italy",
       "url": "https://www.unipd.it/",
       "area": "Applied Cognitive Psychology",
-      "studyType": "MSc (Year 2)",
-      "startDate": "2017-10-01",
+      "studyType": "MSc",
+      "startDate": "2016-10-01",
       "endDate": "2018-07-16",
       "score": "108/110",
       "courses": ["Thesis: What is most salient? Hierarchy of sensory features"],
@@ -175,7 +202,7 @@
       "area": "Psychology",
       "studyType": "BA",
       "startDate": "2013-09-01",
-      "endDate": "2016-07-11",
+      "endDate": "2016-06-30",
       "score": "14.5/20",
       "courses": []
     }
@@ -195,7 +222,7 @@
     },
     {
       "title": "PhD Fellowship (~€59,000)",
-      "date": "2022-01-01",
+      "date": "2018-10-01",
       "awarder": "Italian Ministry of Universities and Research (MUR)",
       "summary": "State scholarship (Borsa di Stato) awarded through national competitive selection for doctoral studies at the University of Padova."
     },
@@ -465,6 +492,15 @@
   ],
   "teaching": [
     {
+      "position": "Tutor (30h/year)",
+      "course": "Statistical Methods in Developmental Psychology",
+      "institution": "Applied Child and Adolescent Psychology Master's, University of Padova",
+      "startDate": "2025-10-01",
+      "endDate": null,
+      "language": "Italian",
+      "summary": "Tutoring for the Master's course."
+    },
+    {
       "position": "Adjunct Professor (online, 20h)",
       "course": "Basic Level Statistics",
       "institution": "Doctoral School, University of Verona",
@@ -478,7 +514,7 @@
       "course": "General Psychology (Module B)",
       "institution": "University of Padova",
       "startDate": "2022-10-01",
-      "endDate": "2026-09-30",
+      "endDate": null,
       "language": "Italian",
       "summary": "Designed online quizzes, moderated forums, and supported student learning for B.Sc. students in Psychological Science."
     },
@@ -494,7 +530,7 @@
       "position": "Workshop Instructor (20h, multiple sessions)",
       "course": "PsychoPy3: programmare un esperimento",
       "institution": "ARCA, Department of Developmental Psychology, University of Padova",
-      "dates": ["2021-11-08", "2022-10-17", "2023-10-16", "2024-04-15", "2024-11-04", "2025-03-17"],
+      "dates": ["2021-12-08", "2022-09-17", "2023-04-17", "2023-10-16", "2024-04-15", "2024-11-04", "2025-03-17", "2025-10-27", "2026-05-04"],
       "summary": "Taught experiment design using the PsychoPy Builder interface, from basics to advanced features."
     }
   ],
@@ -509,7 +545,8 @@
     {
       "position": "Postdoc Representative",
       "organization": "Department of Psychology, University of Bologna",
-      "startDate": "2024-02-20",
+      "startDate": "2024-02-01",
+      "endDate": "2025-11-30",
       "summary": "Representation of postdocs at the departmental board, including bottom-up initiative proposals."
     },
     {
@@ -641,7 +678,7 @@
       "institution": "Université Lumière Lyon 2",
       "location": "Lyon, France",
       "courseLeader": "",
-      "date": "2025-01-17 – present",
+      "date": "2025-01-17 – 2025-12-12",
       "duration": "114 hours"
     },
     {

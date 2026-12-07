@@ -15,4 +15,4 @@ The next edition of my **ARCA Workshop – PsychoPy3: Programmare un esperimento
 
 📜 Participants will receive an **Open Badge** upon completion.
 
-More details and registration info will be available soon.
+More details and registration info: [https://www.dpss.unipd.it/arca/psychopy3](https://www.dpss.unipd.it/arca/psychopy3)
