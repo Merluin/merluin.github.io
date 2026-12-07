@@ -1,5 +1,7 @@
 ---
 layout: post
+lang: en
+permalink: /news/announcement_5/
 title: Media coverage
 date: 2026-09-09 09:00:00+0200
 inline: false

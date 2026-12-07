@@ -1,5 +1,7 @@
 ---
 layout: post
+lang: en
+permalink: /news/announcement_3/
 title: Upcoming ARCA PsychoPy Course – Starting may 4, 2025
 date: 2026-03-02 20:00:00+0200
 inline: false

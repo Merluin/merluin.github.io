@@ -1,5 +1,7 @@
 ---
 layout: distill
+lang: en
+permalink: /blog/2024/Ranalysis/
 title: Data Analysis Template
 date: 2024-09-23
 description: Rproj template for data analysis

@@ -1,5 +1,7 @@
 ---
 layout: post
+lang: en
+permalink: /news/announcement_2/
 title: New Postdoctoral Position at the University of Bologna
 date: 2024-09-01 09:00:00+0200
 inline: false

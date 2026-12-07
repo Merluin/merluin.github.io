@@ -1,5 +1,6 @@
 ---
 layout: about
+lang: en
 title: about
 permalink: /
 subtitle: <a href='#'>Affiliations</a>. Magna Græcia University
