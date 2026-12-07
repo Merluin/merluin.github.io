@@ -1,6 +1,6 @@
 <div class="news">
   {% if page.latest_posts != blank %}
-    {% assign lang_posts = site.posts | where: "lang", site.active_lang %}
+    {% assign lang_posts = site.posts | where: 'lang', site.active_lang %}
     {% assign latest_posts_size = lang_posts | size %}
     <div
       class="table-responsive"

@@ -17,5 +17,4 @@ La prochaine édition de mon **Atelier ARCA – PsychoPy3 : programmer une expé
 
 📜 Les participants recevront un **Open Badge** à l'issue de la formation.
 
-
 Plus de détails et informations d'inscription seront disponibles prochainement.

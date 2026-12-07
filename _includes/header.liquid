@@ -126,9 +126,13 @@
           <li class="nav-item lang-switch">
             {% for l in site.languages %}
               {% if l == site.default_lang %}
-                <a class="nav-link {% if l == site.active_lang %}active{% endif %}" {% static_href %}href="{{ base_url }}"{% endstatic_href %}>{{ l | upcase }}</a>
+                <a class="nav-link {% if l == site.active_lang %}active{% endif %}" {% static_href %} href="{{ base_url }}" {% endstatic_href %}>
+                  {{- l | upcase -}}
+                </a>
               {% else %}
-                <a class="nav-link {% if l == site.active_lang %}active{% endif %}" href="{{ '/' | append: l | append: base_url }}">{{ l | upcase }}</a>
+                <a class="nav-link {% if l == site.active_lang %}active{% endif %}" href="{{ '/' | append: l | append: base_url }}">
+                  {{- l | upcase -}}
+                </a>
               {% endif %}
             {% endfor %}
           </li>

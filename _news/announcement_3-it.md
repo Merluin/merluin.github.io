@@ -17,5 +17,4 @@ La prossima edizione del mio **Workshop ARCA – PsychoPy3: Programmare un esper
 
 📜 Al termine del corso i partecipanti riceveranno un **Open Badge**.
 
-
 Maggiori dettagli e informazioni per l'iscrizione saranno disponibili presto.

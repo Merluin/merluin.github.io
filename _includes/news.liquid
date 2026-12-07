@@ -1,5 +1,5 @@
 <div class="news">
-  {% assign lang_news = site.news | where: "lang", site.active_lang %}
+  {% assign lang_news = site.news | where: 'lang', site.active_lang %}
   {% if lang_news != blank %}
     {% assign news_size = lang_news | size %}
     <div
